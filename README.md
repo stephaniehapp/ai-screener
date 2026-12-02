@@ -4,6 +4,17 @@
 
 [Launch the demo](https://stephaniehapp.github.io/ai-screener/) · [Full portfolio](https://stephaniehapp.github.io/) · Part of my [AI Talent Lab](https://github.com/stephaniehapp)
 
+![Screenshot of the demo](screenshot.png)
+
+## At a glance
+
+| | |
+|---|---|
+| **My role** | Designed the screeners, rubrics and the human-in-the-loop review |
+| **Who uses it** | Candidates, talent partners and hiring managers |
+| **Principle** | The screener gathers evidence. People make every decision |
+| **Status** | Live for IT support and technical customer success roles |
+
 ## The problem
 
 Early screens for skills-heavy roles were slow to schedule and hard to compare fairly.
